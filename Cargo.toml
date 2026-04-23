@@ -24,7 +24,7 @@ glam = "0.28.0"
 image = "0.25"
 env_logger = "0.11.3"
 log = "0.4.21"
-rand = "0.8.5"
+rand = "0.8.6"
 
 [dev-dependencies]
 # profiling
